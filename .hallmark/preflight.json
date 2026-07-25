@@ -1,0 +1,8 @@
+{
+  "scannedAt": "2026-07-25",
+  "fontStack": "Instrument Serif + Inter Tight + IBM Plex Mono",
+  "palette": "Lumen Night Foundry OKLCH (tokens.css)",
+  "motion": "framer-motion page fades + CSS underline draw + role swap",
+  "spacing": "4pt semantic scale",
+  "framework": "Vite + React 19 + react-router-dom + Tailwind 3"
+}
